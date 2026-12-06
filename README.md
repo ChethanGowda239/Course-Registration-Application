@@ -10,3 +10,4 @@ I checked your uploaded project. Currently, it uses:
 Your existing features include student registration, student login, admin login, course subscription, student dashboard and course content pages.
 
 I recommend upgrading it in stages.
+To run program "python app.py"
